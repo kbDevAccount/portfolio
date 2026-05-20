@@ -1,6 +1,6 @@
 # Kenny Burnham — Developer Portfolio
 
-Full-stack engineer focused on cloud-native TypeScript applications, serverless AWS architecture, and multi-platform product development. I build things end-to-end: from DynamoDB access patterns and Lambda microservices to React frontends, React Native mobile apps, and Alexa voice skills.
+Product Manager using AI as a Full Stack engineer focused on cloud-native TypeScript applications, serverless AWS architecture, and multi-platform product development. I build things end-to-end: from DynamoDB access patterns and Lambda microservices to React frontends, React Native mobile apps, and Alexa voice skills.
 
 ---
 
