@@ -119,4 +119,3 @@ Standalone, runnable TypeScript examples extracted from production patterns:
 ## Contact
 
 **GitHub:** [kbDevAccount](https://github.com/kbDevAccount)
-**Email:** kennyburnham@gmail.com
