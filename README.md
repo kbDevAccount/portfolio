@@ -1,10 +1,37 @@
-# Kenny Burnham — Developer Portfolio
+# Kenny Burnham — Portfolio
 
-Product Manager using AI as a Full Stack engineer focused on cloud-native TypeScript applications, serverless AWS architecture, and multi-platform product development. I build things end-to-end: from DynamoDB access patterns and Lambda microservices to React frontends, React Native mobile apps, and Alexa voice skills.
+Product leader with 13 years in education technology, now a Director of Product Management. I lead product teams across two countries, and I stay hands-on: this repo shows what I build myself, end to end, using AI as an engineering partner.
 
 ---
 
-## Featured Project: FrugalNinja
+## How I Work
+
+- **Customers first.** I let customer feedback and data drive the roadmap, and I coach the product managers I lead to do the same.
+- **Own the problem, not just the backlog.** I work through open-ended problems, define what success looks like, and carry an idea through validation, launch, measurement and iteration.
+- **Bring people with me.** I align engineering, operations, marketing, support and executives around a decision, including hard ones.
+- **Build to learn.** I prototype myself, in TypeScript and on AWS, so I understand what is easy, what is hard, and what is worth building before I commit a roadmap.
+
+---
+
+## Product Leadership
+
+**Director of Product Management, Instructure (Parchment)** — Parchment is an academic credentialing network for transcripts, diplomas and student mobility, acquired by Instructure in 2024. I joined in 2013 and grew from project manager to director.
+
+- **Scope:** Seven product areas across the credential lifecycle, from the learner's ordering experience to the systems schools use to fulfill, receive and print credentials.
+- **Consolidation:** Led the analysis and requirements behind retiring five overlapping products that had accumulated through mergers, and designed how customers moved to the core platform.
+- **Zero to one:** Launched a product line that did not previously exist, enabling third parties to order credentials on a learner's behalf.
+- **Operating model:** Rebuilt how product ideas are captured, prioritized and delivered, and led the product-organization side of integrating with Instructure.
+- **Team:** Lead a distributed product team across two countries; I hire, coach and promote product managers.
+
+*Company figures are intentionally left out of this public repo.*
+
+---
+
+## Hands-On: Building Products Myself
+
+The rest of this repo is the work I do when I want to understand a problem from the inside. FrugalNinja is a product I built from scratch, end to end.
+
+### Featured Project: FrugalNinja
 
 A production grocery price comparison platform built entirely from scratch. Users add items to shared shopping lists, compare real-time prices across major retailers, and interact via web, mobile, or Alexa voice commands.
 
@@ -118,4 +145,5 @@ Standalone, runnable TypeScript examples extracted from production patterns:
 
 ## Contact
 
+**LinkedIn:** [linkedin.com/in/kenny-burnham](https://www.linkedin.com/in/kenny-burnham)  
 **GitHub:** [kbDevAccount](https://github.com/kbDevAccount)
